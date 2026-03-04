@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: postgres:13
+    container_name: graphql-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: graphql_app
+      POSTGRES_USER: graphql_user
+      POSTGRES_PASSWORD: securepassword123
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data  # ✅ OLD STYLE - works for 16
+    networks:
+      - graphql-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U graphql_user -d graphql_app"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  graphql-net:
+    driver: bridge

@@ -1,4 +1,4 @@
-package com.ameda.kevin.kisevu.works;
+package com.kisevu.works.intro.controller;
 /*
 *
 @author ameda
@@ -6,6 +6,8 @@ package com.ameda.kevin.kisevu.works;
 *
 */
 
+import com.kisevu.works.intro.entity.Author;
+import com.kisevu.works.intro.entity.Book;
 import org.springframework.graphql.data.method.annotation.Argument;
 import org.springframework.graphql.data.method.annotation.QueryMapping;
 import org.springframework.graphql.data.method.annotation.SchemaMapping;
@@ -16,7 +18,6 @@ import java.util.Optional;
 
 @Controller
 public class BookController {
-
 
     @QueryMapping
     public List<Book> books(){

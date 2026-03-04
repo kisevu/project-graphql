@@ -1,5 +1,7 @@
-package com.ameda.kevin.kisevu.works;
+package com.kisevu.works;
 
+import com.kisevu.works.intro.controller.BookController;
+import com.kisevu.works.intro.entity.Book;
 import org.junit.jupiter.api.Test;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.boot.test.autoconfigure.graphql.GraphQlTest;
