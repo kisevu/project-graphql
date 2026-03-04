@@ -1,4 +1,4 @@
-package com.ameda.kevin.kisevu.works;
+package com.kisevu.works.intro.entity;
 /*
 *
 @author ameda

@@ -1,7 +1,16 @@
-
+#Below the methods defined in the query
+#For fields with '!' are dubbed mandatory
 type Query{
     books: [Book]
     bookById(id:Int) : Book
+    messages: [Message!]
+    messageById(id:ID!): Message
+    users: [User!]!
+}
+
+type Mutation {
+    createUser(username:String!): User!
+    createMessage(content:String!, userId:ID!): Message!
 }
 
 type Book{
@@ -16,3 +25,16 @@ type Author{
     name: String
 }
 
+
+
+type User{
+    id:ID
+    username: String!
+    messages: [Message!]!
+}
+
+type Message{
+    id:ID
+    content:String!
+    user: User!   #message has to have a user
+}

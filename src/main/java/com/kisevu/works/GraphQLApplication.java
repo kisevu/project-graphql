@@ -1,10 +1,11 @@
-package com.ameda.kevin.kisevu.works;
-/*
+package com.kisevu.works;
+
+
+/**
 *
-@author ameda
-@project graphqpl
-*
-*/
+ * @author ameda
+ * @project graphqpl
+ * */
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

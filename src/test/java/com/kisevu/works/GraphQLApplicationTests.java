@@ -1,4 +1,4 @@
-package com.ameda.kevin.kisevu.works;
+package com.kisevu.works;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
